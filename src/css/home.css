@@ -1,0 +1,25 @@
+/* HOME */
+
+.home {
+  text-align: center;
+  padding: 2rem;
+}
+
+.home img {
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+
+.home .info {
+  margin-top: 1.5rem;
+  background-color: #f9f9f9;
+  padding: 1rem;
+  border-left: 4px solid #ccc;
+  text-align: left;
+}
+
+.home h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  color: #444;
+}
